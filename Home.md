@@ -1,10 +1,10 @@
-# 📖 Wiki Sistem PBB Manager v7.1
+# Wiki Sistem PBB Manager v7.1
 
 Selamat datang di Wiki Teknis untuk proyek **PBB Manager**. Dokumen ini berfungsi sebagai pusat informasi mengenai arsitektur, keamanan, dan pemeliharaan sistem.
 
 ---
 
-## 🏗️ Arsitektur & Teknologi
+## Arsitektur & Teknologi
 
 Sistem ini dibangun dengan stack modern yang dioptimalkan untuk performa dan keamanan pada lingkungan server dengan sumber daya terbatas (seperti VPS ARM64).
 
@@ -16,7 +16,7 @@ Sistem ini dibangun dengan stack modern yang dioptimalkan untuk performa dan kea
 
 ---
 
-## 🔒 Hardening & Transparansi Keamanan (Update Akhir Maret 2026)
+## Hardening & Transparansi Keamanan (Update Akhir Maret 2026)
 
 Kami terus melakukan audit keamanan untuk memastikan data warga tetap terlindungi. Berikut adalah langkah-langkah *hardening* terbaru di v7.1:
 
@@ -31,7 +31,7 @@ Kami terus melakukan audit keamanan untuk memastikan data warga tetap terlindung
 
 ---
 
-## 📂 Indeks Dokumentasi Lengkap
+## Indeks Dokumentasi Lengkap
 
 Gunakan panduan berikut untuk kebutuhan operasional Anda:
 
@@ -44,7 +44,7 @@ Gunakan panduan berikut untuk kebutuhan operasional Anda:
 
 ---
 
-## 🛠️ Alur Kerja Teknis (Workflows)
+## Alur Kerja Teknis (Workflows)
 
 ### Modul Mutasi SPPT & SPOP (v7.1)
 Sistem mutasi menggunakan alur 3-langkah (Steper):
@@ -57,7 +57,7 @@ API `/api/restore` dirancang untuk melakukan tugas berat dengan sistem *Rollback
 
 ---
 
-## 📡 Kontak & Pemeliharaan
+## Kontak & Pemeliharaan
 Pastikan untuk selalu menjalankan `npm audit` secara berkala dan melakukan `git pull` untuk mendapatkan pembaruan keamanan terbaru.
 
 *Terakhir diperbarui: 30 Maret 2026*

@@ -1,22 +1,22 @@
-# 📖 Panduan Penggunaan PBB Manager
+# Panduan Penggunaan PBB Manager
 
 Selamat datang di **PBB Manager** — sistem digital untuk mempercepat pendataan dan penarikan Pajak Bumi dan Bangunan secara transparan dan terkoordinasi.
 
 ---
 
-## 👥 Pengenalan Peran Pengguna
+## Pengenalan Peran Pengguna
 
 Setiap pengguna beroperasi sesuai peran yang ditetapkan oleh Admin.
 
 | Peran | Lambang | Akses |
 |---|---|---|
-| **ADMIN** | 👑 | Penuh — kelola semua fitur sistem |
-| **PENARIK** | 📱 | Lapangan — tagih WP di wilayah sendiri |
-| **PENGGUNA** | 🛡️ | Hanya-baca — belum punya izin operasional |
+| **ADMIN** |  | Penuh — kelola semua fitur sistem |
+| **PENARIK** |  | Lapangan — tagih WP di wilayah sendiri |
+| **PENGGUNA** |  | Hanya-baca — belum punya izin operasional |
 
 ---
 
-## 👑 Panduan Admin
+## Panduan Admin
 
 ### 1. Login & Keamanan Akun
 
@@ -25,7 +25,7 @@ Setiap pengguna beroperasi sesuai peran yang ditetapkan oleh Admin.
 3. Sesi akan otomatis berakhir setelah **8 jam** tidak aktif
 4. **Branding & Logo**: Identitas portal warga diatur di menu **Pengaturan > Profil Instansi**. Logo dan nama yang diubah di sana akan otomatis muncul di halaman depan dan halaman login.
 
-> ⚠️ Sistem membatasi **10 percobaan login gagal** per 15 menit untuk mencegah akses tidak sah.
+>  Sistem membatasi **10 percobaan login gagal** per 15 menit untuk mencegah akses tidak sah.
 
 ---
 
@@ -78,9 +78,9 @@ Setiap awal tahun, lakukan langkah berikut sebelum Excel DHKP dibagikan:
 2. Klik **Tambah Akun** untuk membuat pengguna baru
    - Password awal: sesuai pengaturan server (`DEFAULT_USER_PASSWORD` di `.env`)
    - Informasikan password ini ke petugas untuk segera diganti
-3. Klik ikon ✏️ pada kartu pengguna untuk mengubah data atau peran
-4. Klik ikon 🔑 di dalam form edit untuk **Reset Password** ke password default server
-5. Klik ikon 🗑️ untuk menghapus akun (khusus non-Admin)
+3. Klik ikon  pada kartu pengguna untuk mengubah data atau peran
+4. Klik ikon  di dalam form edit untuk **Reset Password** ke password default server
+5. Klik ikon  untuk menghapus akun (khusus non-Admin)
 
 ---
 
@@ -121,7 +121,7 @@ Jika Anda baru saja mengimpor data PBB tahun baru dan datanya masih kosong (Tanp
 3. Pilih file Excel backup alokasi yang pernah Anda buat sebelumnya.
 4. Klik **Pulihkan Alokasi** — sistem akan memetakan ulang petugas berdasarkan NOP secara otomatis.
 
-**⚠️ Hapus Seluruh Data (Reset Tahun Pajak):**
+** Hapus Seluruh Data (Reset Tahun Pajak):**
 1. Klik **Hapus Seluruh Data** — hanya untuk pergantian tahun pajak
 2. Ketik **`HAPUS SEMUA DATA`** di kolom konfirmasi
 3. Klik **Ya, Bersihkan Database**
@@ -149,7 +149,7 @@ Fitur *Self-Service* mempermudah warga untuk mengelola pengajuan perubahan data 
 
 ---
 
-## 📱 Panduan Penarik Pajak
+## Panduan Penarik Pajak
 
 ### 1. Membuka Aplikasi di HP
 
@@ -186,13 +186,13 @@ Jika Wajib Pajak ternyata bukan di wilayah tanggung jawab Anda:
 
 ### 4. Melihat Notifikasi Transfer
 
-1. Klik ikon 🔔 di sudut kanan atas
+1. Klik ikon  di sudut kanan atas
 2. Notifikasi transfer masuk akan tampil di sini
 3. Buka detail untuk **Setujui** atau **Tolak** permintaan
 
 ---
 
-## 🛡️ Panduan Pengguna (Akun Baru)
+## Panduan Pengguna (Akun Baru)
 
 Akun baru secara default mendapat peran **PENGGUNA** dengan akses hanya-baca.
 
@@ -205,10 +205,10 @@ Untuk mendapatkan akses lebih, hubungi **Admin** untuk menaikkan peran menjadi *
 
 ---
 
-## ❓ FAQ & Troubleshooting
+## FAQ & Troubleshooting
 
 **Q: Saya lupa password, bagaimana cara reset?**  
-Hubungi Admin untuk melakukan reset password. Admin bisa mereset password dari menu **Pengguna > Edit** dengan menekan ikon kunci 🔑.
+Hubungi Admin untuk melakukan reset password. Admin bisa mereset password dari menu **Pengguna > Edit** dengan menekan ikon kunci .
 
 **Q: Apakah data saya akan hilang jika saya upload file Excel baru?**  
 **TIDAK.** Dengan fitur *Smart Sync* v2.0, sistem hanya akan memperbarui data yang ada di file Excel. Data lama yang sudah ada di sistem tapi tidak ada di file Excel baru akan tetap aman (tidak dihapus).
