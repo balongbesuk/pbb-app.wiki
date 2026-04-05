@@ -149,6 +149,16 @@ Fitur *Self-Service* mempermudah warga untuk mengelola pengajuan perubahan data 
 
 ---
 
+### 9. Manajemen Peta GIS (v8.0+)
+
+Gunakan modul GIS untuk pemetaan wilayah penagihan secara visual:
+1. Buka menu **Pengaturan > Manajemen Peta**.
+2. **Atur Titik Pusat**: Klik pada peta untuk menentukan lokasi default desa Anda.
+3. **Upload Batas Wilayah (GPX)**: Unggah file GPX untuk membentuk batas RT/RW/Dusun secara otomatis.
+4. **Detail Teknis**: Panduan lengkap mengenai konversi GPX dan Metadata dapat dilihat di **[Panduan Pengaturan GIS](./Panduan-GIS.md)**.
+
+---
+
 ## Panduan Penarik Pajak
 
 ### 1. Membuka Aplikasi di HP
@@ -235,4 +245,4 @@ Tampilan v2.0 sudah dioptimalkan. Jika terasa lambat, coba bersihkan *cache* bro
 
 ---
 
-*Dokumentasi terakhir diperbarui: 30 Maret 2026 (v7.1 - Portal Mutasi & SPOP Print)*
+*Dokumentasi terakhir diperbarui: 5 April 2026 (v8.1 - GIS & Stability Update)*
