@@ -16,7 +16,7 @@ Pencarian, filter status bayar, dan pembagian wilayah penagihan per petugas. Adm
 
 ---
 
-## 2. Panduan Petugas Lapangan (PBB Manager Mobile) - BARU v9.0
+## 2. Panduan Petugas Lapangan (PBB Manager Mobile v1.2.0)
 
 PBB Manager Mobile adalah alat utama bagi petugas (Kepala Dusun/Penarik) untuk bekerja di lapangan secara efisien.
 
@@ -34,15 +34,20 @@ PBB Manager Mobile adalah alat utama bagi petugas (Kepala Dusun/Penarik) untuk b
 
 ---
 
-## 3. Portal Layanan Mandiri (Warga)
+## 3. Portal Layanan Mandiri (Warga) - Update v10.0
 
 Warga dapat mengakses portal publik tanpa perlu login untuk melakukan:
 
-### Cek Tagihan
-Hanya dengan memasukkan NOP, warga dapat melihat status pembayaran dan mencetak draf SPPT.
+### Cek Tagihan (Dengan Proteksi PIN)
+1. Masukkan NOP pada kolom pencarian. Hasil yang ditampilkan akan memiliki **NOP tersensor** (`35.17.XXX.XXX-XXXX.X`).
+2. Untuk membuka NOP lengkap, cetak kwitansi, atau unduh E-SPPT, warga wajib memasukkan **4 digit PIN** dari lembar SPPT fisik mereka.
+3. Percobaan PIN salah dibatasi maksimal **5 kali per 15 menit** per alamat IP.
 
 ### Pengajuan Mutasi
 Jika terjadi perubahan kepemilikan (Waris, Jual Beli, Hibah), warga dapat mengisi form pengajuan dan mengunggah dokumen pendukung di portal publik. Sistem akan menghasilkan draf surat permohonan (.docx) yang dapat diunduh langsung.
+
+### Cloudflare Turnstile (v10.0)
+Portal publik dilindungi oleh Cloudflare Turnstile yang dioptimasi untuk SPA lifecycle. Widget akan otomatis muncul kembali saat berpindah antar tab (Peta GIS ↔ Cek Status) tanpa perlu refresh halaman.
 
 ---
 
@@ -63,8 +68,8 @@ Sistem ini memiliki kemampuan unik untuk mengolah file E-SPPT massal:
 3. Jika menggunakan HP fisik, pastikan HP dan Komputer di WiFi yang sama dan gunakan IP Lokal komputer.
 
 ### Cara Update Aplikasi:
-Setiap ada pembaruan versi (seperti rilis v9.0 ini), Admin harus melakukan build APK baru melalui **EAS Build** dan membagikan filenya kepada petugas lapangan.
+Setiap ada pembaruan versi (seperti rilis v10.0 ini), Admin harus melakukan build APK baru melalui **EAS Build** dan membagikan filenya kepada petugas lapangan.
 
 ---
 
-*Terakhir diperbarui: 16 April 2026*
+*Terakhir diperbarui: 23 Mei 2026 (v10.0)*

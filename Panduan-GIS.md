@@ -1,4 +1,4 @@
-# Panduan Pengaturan GIS Desa (v8.0+)
+# Panduan Pengaturan GIS Desa (v10.0)
 
 Sistem **GIS Command Center v2.0** dirancang untuk memudahkan manajemen pemetaan pajak secara visual dan interaktif. Berikut adalah panduan penyiapan dan penggunaan peta desa.
 
@@ -50,7 +50,7 @@ Pengguna dapat mengaktifkan/menonaktifkan layer tertentu untuk fokus pada area s
 
 ---
 
-## 4. Pencarian WP Belum Lunas di Peta (v8.1)
+## 4. Pencarian WP Belum Lunas di Peta
 
 Fitur ini membantu Admin atau Petugas mencari penunggak pajak langsung dari peta:
 1. Klik pada salah satu wilayah di peta.
@@ -61,11 +61,24 @@ Fitur ini membantu Admin atau Petugas mencari penunggak pajak langsung dari peta
 
 ---
 
-## 5. Keamanan & Performa GIS
+## 5. Proteksi NOP pada GIS Publik vs Admin (BARU v10.0)
+
+### Peta GIS Publik (Tanpa Login)
+- **NOP Tersensor**: Semua NOP pada popup detail WP di peta publik disensor menjadi format `35.17.XXX.XXX-XXXX.X`.
+- **Aksi Dilindungi PIN**: Tombol "Bayar Online" dan "Cek Bapenda" memerlukan verifikasi PIN NOP 4-digit sebelum mengirim data ke portal Bapenda.
+- **Rate Limiting**: Maksimal 5 percobaan PIN salah per 15 menit per IP.
+
+### Peta GIS Admin (Dengan Login)
+- **NOP Transparan**: Admin melihat NOP lengkap tanpa sensor di peta dashboard `/peta`.
+- **Akses Langsung**: Admin dapat menyalin data, mengedit layer, dan mengelola wilayah tanpa hambatan PIN.
+
+---
+
+## 6. Keamanan & Performa GIS
 
 - **Admin API Guard**: Penambahan/penghapusan data geografis hanya dapat dilakukan dengan sesi Admin.
 - **XSS Protection**: Seluruh metadata wilayah (nama Dusun/RT/RW) yang muncul di tooltip disanitasi secara ketat untuk mencegah serangan injeksi.
 - **Dynamic Portaling**: Dialog peta dirancang agar tetap tampil sempurna meskipun pengguna sedang menggunakan mode layar penuh (Fullscreen).
 
 ---
-*Terakhir diperbarui: 5 April 2026 (Stabilitas v8.1)*
+*Terakhir diperbarui: 23 Mei 2026 (v10.0)*
